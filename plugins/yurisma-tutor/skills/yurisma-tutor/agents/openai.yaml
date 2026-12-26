@@ -1,0 +1,7 @@
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "yulibrary"
+      description: "유리스마 튜터의 수업 재료와 판정"
+      transport: "streamable_http"
+      url: "https://yurisma-tutor-production.up.railway.app/mcp"

@@ -1,0 +1,12 @@
+{
+  "name": "yurisma",
+  "owner": { "name": "유리스마" },
+  "description": "유리스마 튜터: 스스로 말하게 하는 중고등학생 공부 튜터",
+  "plugins": [
+    {
+      "name": "yurisma-tutor",
+      "source": "./plugins/yurisma-tutor",
+      "description": "답을 먼저 알려 주지 않고 한 번에 하나씩 물어서 스스로 말하게 하는 공부 튜터. 단원과 개념, 수학 문제, 영어 지문과 어휘, 탐구 주제, 글쓰기, 고전."
+    }
+  ]
+}
