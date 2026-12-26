@@ -2,20 +2,55 @@
 
 답을 먼저 알려 주지 않고 한 번에 하나씩 물어서 스스로 말하게 하는 공부 튜터입니다. 중학생과 고등학생의 교과 단원, 개념, 수학 문제, 영어 지문과 어휘, 탐구 주제, 보고서와 글쓰기, 고전 읽기를 함께합니다.
 
-## Claude 에 설치하기
+## 설치하기
 
-1. Claude 에서 [플러그인 화면](https://claude.ai/customize/plugins)을 엽니다.
-2. **Add** 를 누르고 **Add marketplace** 를 고릅니다.
-3. 이 주소를 붙여 넣습니다: `https://github.com/daniel8824-del/yurisma-tutor`
-4. 목록에 나온 「유리스마 튜터」(yurisma-tutor)를 추가합니다.
-5. 새 대화에서 「유리스마 튜터로 중2 과학 공부하자」처럼 이름을 불러 시작합니다.
+설치 주소는 하나입니다. 로그인이나 열쇠는 필요 없습니다.
 
-로그인이나 열쇠는 필요 없습니다. Claude Code 에서는 이렇게 설치합니다.
+`https://github.com/daniel8824-del/yurisma-tutor`
+
+### Claude (웹)
+
+1. 왼쪽 메뉴에서 **플러그인**을 엽니다.
+2. **추가**를 누르고 **마켓플레이스 추가**를 고른 뒤 **저장소에서 추가**를 누릅니다.
+3. 위 주소를 붙여 넣고, 아래에 뜨는 **사용**을 누른 뒤 **동기화**를 누릅니다.
+4. 목록에서 **유리스마 튜터**를 열고 **추가**를 누릅니다.
+5. 커넥터 yulibrary 옆의 **연결**을 누르고 **계속**, **추가**를 차례로 누릅니다. 이 단계를 빠뜨리면 수업이 열리지 않습니다.
+6. 새 대화에서 「유리스마 튜터로 중2 과학 공부하자」라고 말합니다. 도구를 써도 되는지 물으면 허용합니다.
+
+### Claude Code
+
+이렇게 말하면 됩니다. 설치한 뒤에는 새 대화를 엽니다.
+
+```
+이 플러그인을 설치해 줘: https://github.com/daniel8824-del/yurisma-tutor
+```
+
+명령으로 넣으려면 아래 두 줄입니다.
 
 ```
 /plugin marketplace add daniel8824-del/yurisma-tutor
 /plugin install yurisma-tutor@yurisma
 ```
+
+### Codex
+
+터미널에 아래 두 줄을 넣고 새 대화를 엽니다.
+
+```
+codex plugin marketplace add daniel8824-del/yurisma-tutor
+codex plugin add yurisma-tutor@yurisma
+```
+
+### 플러그인을 넣을 수 없는 앱
+
+스킬과 MCP 를 따로 넣습니다. 둘 다 있어야 합니다. AI 에게 이렇게 말하고, MCP 를 직접 넣어야 하는 앱이면 설정의 MCP 칸에 둘째 줄의 주소를 넣고 로그인은 없음으로 둡니다.
+
+```
+이 스킬을 설치해 줘: https://github.com/daniel8824-del/yurisma-tutor
+이 MCP도 연결해 줘: https://yurisma-tutor-production.up.railway.app/mcp (로그인 없음)
+```
+
+스킬 폴더는 `plugins/yurisma-tutor/skills/yurisma-tutor` 입니다. `references` 폴더까지 통째로 넣습니다.
 
 ## 쓰는 법
 
