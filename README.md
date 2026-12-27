@@ -20,9 +20,16 @@ MCP 하나만 넣으면 됩니다. 로그인이나 열쇠는 없습니다.
 이 MCP를 설치해 줘: https://github.com/daniel8824-del/yurisma-tutor
 ```
 
+### 어사이드
+
+1. 설정(맥은 ⌘와 쉼표)을 열고 왼쪽의 **도구**, 위쪽의 **MCP**를 누릅니다.
+2. 목록 맨 아래의 **추가**를 누릅니다.
+3. 이름에 `yurisma-tutor`, 유형은 **원격 HTTPS**, 서버 URL에 아래 주소를 넣습니다. 이름 칸은 영문만 받습니다.
+4. 로그인을 꼭 **없음**으로 바꾸고 **추가**를 누릅니다.
+
 ### 주소를 직접 넣는 앱
 
-설정의 MCP 칸에 아래 주소를 넣고, 로그인은 없음으로 둡니다.
+설정의 MCP 칸에 이름 `yurisma-tutor`와 아래 주소를 넣고, 로그인은 없음으로 둡니다.
 
 ```
 https://yurisma-tutor-production.up.railway.app/mcp
