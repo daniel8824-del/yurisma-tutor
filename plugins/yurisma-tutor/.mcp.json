@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "yulibrary": {
+    "yurisma-tutor": {
       "type": "http",
       "url": "https://yurisma-tutor-production.up.railway.app/mcp",
       "extensions": {
