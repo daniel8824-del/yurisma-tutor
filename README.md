@@ -8,7 +8,7 @@ MCP 하나만 넣으면 됩니다. 로그인이나 열쇠는 없습니다.
 
 ### Claude (웹 · 앱)
 
-**[여기를 눌러 Claude에 추가하기](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=%EC%9C%A0%EB%A6%AC%EC%8A%A4%EB%A7%88%20%ED%8A%9C%ED%84%B0&connectorUrl=https%3A%2F%2Fyurisma-tutor-production.up.railway.app%2Fmcp)**
+**[여기를 눌러 Claude에 추가하기](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=%EC%9C%A0%EB%A6%AC%EC%8A%A4%EB%A7%88%20%ED%8A%9C%ED%84%B0&connectorUrl=https%3A%2F%2Fyulibrary-tutor-production.up.railway.app%2Fmcp)**
 
 창이 열리면 **계속**, **추가**를 차례로 누릅니다. 끝입니다.
 
@@ -32,7 +32,7 @@ MCP 하나만 넣으면 됩니다. 로그인이나 열쇠는 없습니다.
 설정의 MCP 칸에 이름 `yurisma-tutor`와 아래 주소를 넣고, 로그인은 없음으로 둡니다.
 
 ```
-https://yurisma-tutor-production.up.railway.app/mcp
+https://yulibrary-tutor-production.up.railway.app/mcp
 ```
 
 설치한 뒤 새 대화에서 「유리스마 튜터로 중2 과학 공부하자」라고 말합니다. 도구를 써도 되는지 물으면 허용합니다.
